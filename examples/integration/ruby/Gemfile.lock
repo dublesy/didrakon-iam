@@ -69,7 +69,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     openid_connect (2.5.0)
       activemodel
       attr_required (>= 1.0.0)
@@ -84,7 +84,7 @@ GEM
       webfinger (~> 2.0)
     prism (1.9.0)
     public_suffix (7.0.5)
-    puma (8.0.2)
+    puma (8.0.4)
       nio4r (~> 2.0)
     rack (3.2.8)
     rack-oauth2 (2.3.0)
@@ -136,7 +136,7 @@ PLATFORMS
 DEPENDENCIES
   jwt (= 3.3.0)
   openid_connect (= 2.5.0)
-  puma (= 8.0.2)
+  puma (= 8.0.4)
   rackup (= 2.3.1)
   sinatra (= 4.2.1)
 
